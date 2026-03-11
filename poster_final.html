@@ -68,7 +68,7 @@
     width: 6400px;
     height: 3850px;
     display: grid;
-    grid-template-columns: 2000px 2400px 2000px;
+    grid-template-columns: 2200px 2000px 2200px;
     grid-template-rows: 1283px 1283px 1284px;
     border-top: none;
     overflow: hidden;
@@ -80,10 +80,10 @@
     grid-row: 1 / 4;
     background: rgba(2, 10, 26, 0.88);
     border-right: none;
-    padding: 16px 8px 10px 8px;
+    padding: 16px 8px 6px 8px;
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 6px;
     overflow: hidden;
   }
 
@@ -100,7 +100,7 @@
     overflow: hidden;
     padding: 0;
     max-height: 1284px;
-    width: 2400px;
+    width: 2000px;
   }
   .center-cell:first-of-type { border-top: none; }
   .center-title {
@@ -125,7 +125,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 6px;
+    padding: 24px 30px;
     overflow: hidden;
   }
   .center-img-wrap img {
@@ -141,11 +141,11 @@
     grid-row: 1 / 4;
     background: rgba(2, 10, 26, 0.88);
     border-left: 3px solid rgba(0,200,220,0.4);
-    padding: 16px 8px 10px 8px;
+    padding: 16px 8px 6px 8px;
     display: flex;
     flex-direction: column;
-    gap: 8px;
-    overflow: hidden;
+    gap: 6px;
+    overflow: visible;
   }
 
   /* ── SECTION PANEL ── */
@@ -154,26 +154,26 @@
     border: 1.5px solid rgba(0, 175, 205, 0.45);
     border-left: 5px solid #00c8d4;
     border-radius: 5px;
-    padding: 12px 14px 10px 14px;
+    padding: 10px 14px 8px 14px;
     flex-shrink: 0;
   }
 
   .section-title {
     font-family: 'Orbitron', sans-serif;
-    font-size: 72px;
+    font-size: 58px;
     font-weight: 700;
     color: #00e5ff;
     text-transform: uppercase;
     letter-spacing: 2px;
-    margin-bottom: 14px;
+    margin-bottom: 10px;
     text-shadow: 0 0 18px rgba(0,229,255,0.55);
     line-height: 1.0;
     border-bottom: 1px solid rgba(0,200,220,0.3);
-    padding-bottom: 8px;
+    padding-bottom: 6px;
   }
 
   .body-text {
-    font-size: 52px;
+    font-size: 58px;
     font-weight: 500;
     color: #ffffff;
     line-height: 1.35;
@@ -205,13 +205,13 @@
     padding: 6px 10px;
   }
   .component-title {
-    font-size: 52px;
+    font-size: 58px;
     font-weight: 700;
     color: #00e5ff;
     margin-bottom: 2px;
   }
   .component-desc {
-    font-size: 52px;
+    font-size: 58px;
     color: #ffffff;
     line-height: 1.3;
   }
@@ -231,22 +231,22 @@
   .tree-wrap img {
     height: 100%;
     width: 100%;
-    object-fit: cover;
+    object-fit: contain;
     object-position: center center;
     display: block;
   }
 
   /* ── RIGHT COLUMN CONTENT ── */
-  .hw-item { margin-bottom: 10px; }
+  .hw-item { margin-bottom: 7px; }
   .hw-item:last-child { margin-bottom: 0; }
   .hw-title {
-    font-size: 52px;
+    font-size: 58px;
     font-weight: 700;
     color: #00e5ff;
     margin-bottom: 3px;
   }
   .hw-desc {
-    font-size: 52px;
+    font-size: 58px;
     color: #ffffff;
     line-height: 1.3;
   }
@@ -260,13 +260,13 @@
     display: flex;
     align-items: flex-start;
     gap: 8px;
-    font-size: 52px;
+    font-size: 58px;
     color: #ffffff;
     line-height: 1.3;
   }
   .tech-dot {
     color: #cc44ff;
-    font-size: 52px;
+    font-size: 58px;
     margin-top: 2px;
     flex-shrink: 0;
   }
@@ -274,16 +274,16 @@
   .terms-grid {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 6px;
   }
   .term-title {
-    font-size: 52px;
+    font-size: 58px;
     font-weight: 700;
     color: #00e5ff;
     margin-bottom: 2px;
   }
   .term-desc {
-    font-size: 52px;
+    font-size: 58px;
     color: #ffffff;
     line-height: 1.3;
   }
@@ -310,13 +310,13 @@
 </head>
 <body>
 
-<div class="bg"><img src="assets/bg.png" alt="bg"></div>
+<div class="bg"><img src="/home/ubuntu/upload/chai_bg_landscape_v2(1).png" alt="bg"></div>
 
 <div class="poster">
 
   <!-- HEADER -->
   <div class="header">
-    <img src="assets/header_6400.png" alt="header">
+    <img src="/home/ubuntu/poster/header_6400.png" alt="header">
   </div>
 
   <!-- SEPARATOR -->
@@ -368,7 +368,7 @@
       </div>
 
       <div class="tree-wrap">
-        <img src="assets/ai_tree_misty_v2.png" alt="AI Timeline Tree">
+        <img src="/home/ubuntu/poster/ai_tree_misty_v2.png" alt="AI Timeline Tree">
       </div>
 
     </div><!-- /col-left -->
@@ -376,21 +376,21 @@
     <!-- ══ CENTER ROW 1: System Architecture ══ -->
     <div class="center-cell" style="grid-row:1; grid-column:2;">
       <div class="center-img-wrap">
-        <img src="assets/sysarch_final.png" alt="System Architecture">
+        <img src="/home/ubuntu/poster/sysarch_final.png" alt="System Architecture">
       </div>
     </div>
 
     <!-- ══ CENTER ROW 2: Interaction State Machines ══ -->
     <div class="center-cell" style="grid-row:2; grid-column:2;">
       <div class="center-img-wrap">
-        <img src="assets/state_machine.png" alt="Interaction State Machines">
+        <img src="/home/ubuntu/upload/state_machine_scifi_v3(1).png" alt="Interaction State Machines">
       </div>
     </div>
 
     <!-- ══ CENTER ROW 3: Network Architecture ══ -->
     <div class="center-cell" style="grid-row:3; grid-column:2; height:1284px; max-height:1284px;">
       <div class="center-img-wrap" style="height:1284px; max-height:1284px; overflow:hidden;">
-        <img src="assets/network_arch_fixed.png" alt="Network Architecture" style="max-width:2944px; max-height:1284px; width:auto; height:auto; object-fit:contain;">
+        <img src="/home/ubuntu/poster/network_arch_fixed.png" alt="Network Architecture" style="max-width:2944px; max-height:1284px; width:auto; height:auto; object-fit:contain;">
       </div>
     </div>
 
@@ -432,18 +432,17 @@
           <div class="term-item"><div class="term-title">RTSP – Real-Time Streaming</div><div class="term-desc">Network protocol for streaming audio and video from robot to host machine.</div></div>
           <div class="term-item"><div class="term-title">WebGL – Web Graphics Library</div><div class="term-desc">JavaScript API for GPU-accelerated rendering of the interactive 3D AI timeline.</div></div>
           <div class="term-item"><div class="term-title">LLM – Large Language Model</div><div class="term-desc">Customized neural network that understands language and generates human-like responses.</div></div>
-          <div class="term-item"><div class="term-title">FastAPI</div><div class="term-desc">Python web framework on the host machine connecting robot conversation to visual display.</div></div>
         </div>
       </div>
 
-      <div class="section-panel" style="flex-shrink:0; margin-top:auto;">
+      <div class="section-panel" style="flex-shrink:0; padding:8px 14px 8px 14px;">
         <div style="display:flex; align-items:center; justify-content:center; gap:50px;">
           <div style="display:flex; flex-direction:column; align-items:center; gap:14px;">
-            <img src="assets/qr_aiccore.png" alt="QR Code" style="width:300px; height:300px; display:block; border:3px solid rgba(0,200,220,0.6); border-radius:8px;">
-            <div style="font-family:'Orbitron',sans-serif; font-size:36px; font-weight:700; color:#00e5ff; letter-spacing:2px; text-shadow:0 0 12px rgba(0,229,255,0.5); text-align:center;">AI-CCORE</div>
+            <img src="/home/ubuntu/poster/qr_aiccore.png" alt="QR Code" style="width:300px; height:300px; display:block; border:3px solid rgba(0,200,220,0.6); border-radius:8px;">
+            <div style="font-family:'Orbitron',sans-serif; font-size:38px; font-weight:700; color:#00e5ff; letter-spacing:2px; text-shadow:0 0 12px rgba(0,229,255,0.5); text-align:center;">AI-CCORE</div>
           </div>
-          <img src="assets/logo_ist.png" alt="College of IS&T" style="height:260px; width:auto; object-fit:contain;">
-          <img src="assets/logo_uno.png" alt="University of Nebraska Omaha" style="height:160px; width:auto; object-fit:contain;">
+          <img src="/home/ubuntu/upload/pasted_file_E44VKK_image.png" alt="College of IS&T" style="height:240px; width:auto; object-fit:contain;">
+          <img src="/home/ubuntu/upload/pasted_file_rz8W9F_image.png" alt="University of Nebraska Omaha" style="height:150px; width:auto; object-fit:contain;">
         </div>
       </div>
 
